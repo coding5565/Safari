@@ -1,0 +1,11 @@
+.env
+olimpiada.db
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.db
+.sqlite
+.sqlite3
+results/
+temp/
